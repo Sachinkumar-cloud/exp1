@@ -1,1 +1,1 @@
-printf("sachin")
+print("sachin")
